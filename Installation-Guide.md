@@ -10,16 +10,21 @@
 - Reboot your device to bootloader
 - Flash boot and vendor_boot in both slot using fastboot command
 
-```bash
+```
 fastboot flash boot --slot=all /path/to/your/boot.img```
 
-```bash
+#
+
+```
 fastboot flash vendor_boot --slot=all /path/to/your/vendor_boot.img```
 
+#
 - After that reboot to recovery using command:
+
 ```bash
 fastboot reboot recovery```
 
+#
 - After you're in recovery, go to Wipe Data/Cache menu and select Format data/Factory reset
 
 - Next, select Install Update/Apply Update
@@ -35,6 +40,7 @@ fastboot reboot recovery```
 ```bash
 adb sideload /path/to/your/Rom.zip```
 
+#
 *For Bugjaeger users can directly choose ADB Sideloading and select the rom.zip
 
 - Wait until Installation process finish
