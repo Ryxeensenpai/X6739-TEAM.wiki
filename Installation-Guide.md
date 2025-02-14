@@ -11,20 +11,22 @@
 - Flash boot and vendor_boot in both slot using fastboot command
 
 ```
-fastboot flash boot --slot=all /path/to/your/boot.img```
+fastboot flash boot --slot=all /path/to/your/boot.img
+```
 
-#
 
 ```
-fastboot flash vendor_boot --slot=all /path/to/your/vendor_boot.img```
+fastboot flash vendor_boot --slot=all /path/to/your/vendor_boot.img
+```
 
-#
+
 - After that reboot to recovery using command:
 
-```bash
-fastboot reboot recovery```
+```
+fastboot reboot recovery
+```
 
-#
+
 - After you're in recovery, go to Wipe Data/Cache menu and select Format data/Factory reset
 
 - Next, select Install Update/Apply Update
@@ -37,10 +39,11 @@ fastboot reboot recovery```
 
 - After select ADB option, in the ADB Fastboot Platform Tools (cmd), write command:
 
-```bash
-adb sideload /path/to/your/Rom.zip```
+```
+adb sideload /path/to/your/Rom.zip
+```
 
-#
+
 *For Bugjaeger users can directly choose ADB Sideloading and select the rom.zip
 
 - Wait until Installation process finish
