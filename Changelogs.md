@@ -3,6 +3,7 @@
 Changelogs :
 
 14/02/2025
+* Drop vendor boot from Rom packages since we start rolling out user build, so vendor boot will be separate from rom and build as user debug, this help people that want to change rom able to flash custom kernel like Mahiru to get acces to root with KSU easily
 * Drop speed profiles services
 * Add more dalvik tweaks and etc
 * Add RIL power saving tweaks to reduce battery drain
