@@ -1,7 +1,7 @@
 **Follow the instructions carefully!!!**
 
 **Step 1 :**
-- First you must be on **XOS 14 Firmware with 722 version**
+- First you must be on **XOS 14 Firmware with 722 version or above**
 - Secondly you must already unlock your bootloader, (optional: disable vbmeta)
 - After that you must have ADB Fastboot Platform Tools in your Pc/Laptop or bugjaeger on Second phones if you don't have Pc/Laptop
 - Download all packages (Rom, Vendor_boot, boot, etc)
