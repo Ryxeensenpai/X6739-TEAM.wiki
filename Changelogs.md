@@ -1,6 +1,14 @@
 **Latest Changelogs**
 
 Changelogs :
+23/03/2025
+* Upstream kernel to 5.10.234
+* Reduce lagging while using youtube pip
+* Switch to lineage libperfmgr
+* Fix Fingerprint On Display (FOD)
+* Switch to AIDL Light Transsion hal
+* Move swap into fstab
+* Build BesLoudness
 
 25/02/2025
 * Drop unused engineer mode permission
